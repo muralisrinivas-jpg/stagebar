@@ -1,0 +1,10 @@
+{
+  "name": "stagebar",
+  "version": "0.1.0",
+  "description": "StageBar, by Rolxx: a band above the prompt with each video part's stages, running jobs, time left and done alerts.",
+  "author": {
+    "name": "Rolxx"
+  },
+  "types": "./types/index.d.ts",
+  "license": "UNLICENSED"
+}

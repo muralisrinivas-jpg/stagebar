@@ -1,0 +1,5 @@
+{
+  "name": "rolxx-tools",
+  "owner": { "name": "Rolxx" },
+  "plugins": [{ "name": "stagebar", "source": "./" }]
+}
